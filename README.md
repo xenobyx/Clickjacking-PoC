@@ -34,3 +34,6 @@ https://github.com/user-attachments/assets/9af7e38c-0206-4d2d-80c7-ad67d4e778f8
 - A page can refuse to load inside an iframe because of `Content-Security-Policy: frame-ancestors` or `X-Frame-Options` restrictions. An iframe `load` event does **not** prove that the target rendered successfully.
 - Cross-origin browser restrictions prevent this page from directly reading or controlling a target application’s DOM.
 - The Username and Password overlays are demonstration inputs; they do not submit or persist credentials.
+
+## TODO
+- Add a multistage clickjacking template
