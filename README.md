@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/9af7e38c-0206-4d2d-80c7-ad67d4e778f8
 
 ## Getting started
 
-1. Save `clickjacking_multistage_poc.html` locally.
+1. Save `clickjacking_poc.html` locally.
 2. Open the HTML file in a modern browser.
 3. Enter the URL of an authorised test application and choose **Load URL**.
 4. If embedding succeeds, use the overlay controls to add demonstration elements.
