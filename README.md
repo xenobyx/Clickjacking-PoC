@@ -36,4 +36,4 @@ https://github.com/user-attachments/assets/9af7e38c-0206-4d2d-80c7-ad67d4e778f8
 - The Username and Password overlays are demonstration inputs; they do not submit or persist credentials.
 
 ## TODO
-- Add a multistage clickjacking template
+- [ ] Add a multistage clickjacking template
