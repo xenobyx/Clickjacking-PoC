@@ -6,7 +6,7 @@ A single-page HTML test harness for examining iframe embedding, overlay placemen
 > 
 
 ## Interface preview
-
+https://github.com/user-attachments/assets/9af7e38c-0206-4d2d-80c7-ad67d4e778f8
 
 
 ## Features
@@ -21,7 +21,7 @@ A single-page HTML test harness for examining iframe embedding, overlay placemen
 
 ## Getting started
 
-1. Save `clickjacking_multistage_poc_iframe_opacity.html` locally.
+1. Save `clickjacking_multistage_poc.html` locally.
 2. Open the HTML file in a modern browser.
 3. Enter the URL of an authorised test application and choose **Load URL**.
 4. If embedding succeeds, use the overlay controls to add demonstration elements.
@@ -34,14 +34,3 @@ A single-page HTML test harness for examining iframe embedding, overlay placemen
 - A page can refuse to load inside an iframe because of `Content-Security-Policy: frame-ancestors` or `X-Frame-Options` restrictions. An iframe `load` event does **not** prove that the target rendered successfully.
 - Cross-origin browser restrictions prevent this page from directly reading or controlling a target application’s DOM.
 - The Username and Password overlays are demonstration inputs; they do not submit or persist credentials.
-- This is a manual visual test harness, not an automated exploit or proof that clickjacking is possible.
-- The supplied image is a **static rendering**, not a captured interactive browser session.
-
-## Files
-
-- `clickjacking_multistage_poc_iframe_opacity.html` — the application.
-- `interface_static_preview.png` — static interface preview referenced by this README.
-- `README.md` — this documentation.
-
-Keep these files together so the image renders correctly in Markdown viewers such as GitHub or VS Code.# Clickjacking-PoC-Multistage-
-This is a clickjacking PoC script with draggable elements and buttons to load the site on different devices
