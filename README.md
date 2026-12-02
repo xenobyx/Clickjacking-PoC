@@ -7,13 +7,7 @@ A single-page HTML test harness for examining iframe embedding, overlay placemen
 
 ## Interface preview
 
-Static interface preview showing the application preview area and overlay controls
 
-!Static interface preview showing the application preview area and overlay controls
-
-Static interface preview showing the application preview area and overlay controls
-
-*Static HTML rendering of the interface before loading a target. This is **not** a live browser screenshot: dynamic controls, the iframe contents and JavaScript-created overlays are not shown. Actual browser appearance may differ.*
 
 ## Features
 
