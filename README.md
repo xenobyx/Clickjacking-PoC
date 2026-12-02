@@ -1,4 +1,4 @@
-# Clickjacking Multistage PoC
+# Clickjacking PoC
 
 A single-page HTML test harness for examining iframe embedding, overlay placement and browser clickjacking-related restrictions during authorised security assessments.
 
