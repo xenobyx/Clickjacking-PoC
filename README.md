@@ -15,6 +15,7 @@ https://github.com/user-attachments/assets/86fb46fa-9078-4b5a-b078-f60c4822b114
 - **Draggable overlays:** Add and reposition Username and Password input fields, a Sign in button or a custom action button over the preview. The Password field masks typed characters.
 - **Per-element CSS editor:** Select an overlay to independently change its width, height, border radius, font size, background colour, text colour and border colour. Slider and colour-picker changes are applied live.
 - **Overlay appearance:** Adjust overlay opacity and a general button colour.
+- **Credential capturing:** Sends an XMLHttpRequest to http://localhost:8000 with captured username displayed in the u URL parameter and password displayed in the p URL parameter
 - **Email drag-and-drop demonstration:** Create a draggable text chip from the configured email value and attempt to drop it onto a compatible input. Browser restrictions may affect this interaction.
 - **Overlay cleanup:** Remove selected overlays or clear them as needed.
 
