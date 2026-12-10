@@ -14,7 +14,9 @@ A single-page HTML test harness for examining iframe embedding, overlay placemen
 > 
 
 ## Interface preview
-https://github.com/user-attachments/assets/6ac472c6-70cf-44ec-847f-e9d5811865a5
+https://github.com/user-attachments/assets/247182f9-71e4-43ed-9337-778978aa59ef
+
+
 
 ## Features
 
