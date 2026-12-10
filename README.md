@@ -1,3 +1,11 @@
+
+
+
+
+
+
+
+
 # Clickjacking PoC
 
 A single-page HTML test harness for examining iframe embedding, overlay placement and browser clickjacking-related restrictions during authorised security assessments.
@@ -6,7 +14,7 @@ A single-page HTML test harness for examining iframe embedding, overlay placemen
 > 
 
 ## Interface preview
-https://github.com/user-attachments/assets/86fb46fa-9078-4b5a-b078-f60c4822b114
+https://github.com/user-attachments/assets/6ac472c6-70cf-44ec-847f-e9d5811865a5
 
 ## Features
 
